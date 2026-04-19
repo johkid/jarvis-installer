@@ -1,0 +1,16 @@
+PROPRIETARY — Public for Audit Purposes
+
+Copyright (c) Sungmin Joh.
+
+This repository's contents are made publicly visible so that users can audit
+what will execute on their machine before installation. This does not grant
+any right to:
+
+- Copy or redistribute the installer script or any part of this repository
+- Modify and republish under the Jarvis name
+- Use the installer script to attempt access to private Jarvis repositories
+  without a valid license token
+
+For licensing and commercial inquiries:
+  https://johkid.com
+  ansjoh0217@gmail.com
